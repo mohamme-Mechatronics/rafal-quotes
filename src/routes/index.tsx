@@ -88,8 +88,8 @@ function Dashboard({ pw, onLogout }: { pw: string; onLogout: () => void }) {
           <BrandMark className="h-6 shrink-0 md:h-7" />
         </div>
       </header>
-      <main className="mx-auto w-full max-w-7xl flex-1 p-3 md:p-5">
-        <div className="rounded-2xl border border-border bg-card shadow-sm">
+      <main className="mx-auto w-full max-w-7xl flex-1 overflow-x-hidden md:p-5">
+        <div className="bg-card md:rounded-2xl md:border md:border-border md:shadow-sm">
           {tab === "quote" ? <QuoteBuilder pw={pw} /> : <Catalog pw={pw} />}
         </div>
       </main>

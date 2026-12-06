@@ -67,7 +67,7 @@ export function Catalog({ pw }: { pw: string }) {
     if (!window.confirm(`حذف "${r.name}" نهائياً؟`)) return;
     try { await del({ data: { pw, key: r.key } }); await refetch(); } catch (e) { alert((e as Error).message); }
   };
-  const [tab, setTab] = useState<"item" | "datasheet">("item");
+  const tab = "item" as "item" | "datasheet";
   const [q, setQ] = useState("");
   const [editing, setEditing] = useState<Row | null>(null);
   const [adding, setAdding] = useState(false);
@@ -116,10 +116,6 @@ export function Catalog({ pw }: { pw: string }) {
   return (
     <div className="flex flex-1 flex-col overflow-hidden">
       <div className="space-y-2 p-3">
-        <div className="grid grid-cols-2 gap-1.5">
-          <button onClick={() => setTab("item")} className={`rounded-lg py-2 text-sm ${tab === "item" ? "bg-primary font-semibold text-primary-foreground" : "bg-muted"}`}>الأصناف والأسعار</button>
-          <button onClick={() => setTab("datasheet")} className={`rounded-lg py-2 text-sm ${tab === "datasheet" ? "bg-primary font-semibold text-primary-foreground" : "bg-muted"}`}>الكتالوجات PDF</button>
-        </div>
         {tab === "item" && (
           <button onClick={() => setAdding(true)} className="flex w-full items-center justify-center gap-1 rounded-lg border-2 border-dashed border-primary py-2 text-sm font-semibold text-primary">
             <Plus className="h-4 w-4" /> إضافة صنف
@@ -133,7 +129,7 @@ export function Catalog({ pw }: { pw: string }) {
       <div className="flex-1 space-y-2 overflow-y-auto px-3 pb-6">
         {groups.map((g) => {
           const base = g.id === "racks" ? ["Pylontech", "Hithium"] : [];
-          const brands = [...new Set([...base, ...g.rows.map(brandOf)])].sort((a, b) => brandRank(a) - brandRank(b));
+          const brands = g.id === "panels" || g.id === "inverters" ? [""] : [...new Set([...base, ...g.rows.map(brandOf)])].sort((a, b) => brandRank(a) - brandRank(b));
           const id = tab + ":" + g.id;
           return (
             <Folder key={id} title={g.title} count={g.rows.length} open={isOpen(id)} onToggle={() => toggle(id)} level={0}>
