@@ -28,3 +28,9 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project rules
+- Access is one shared password (secret DASHBOARD_PASSWORD) checked in every server function in src/lib/crm.functions.ts; tables have RLS on with no policies, so only server code (service role) reaches them. Why: imported app used this model.
+- Quote PDFs uploaded for WhatsApp links go to private bucket `quote-files` with signed URLs. Why: no public files.
+- `sendAttachment` is a stub (bot not imported). Why: bot sending was out of scope.
+- Keep catalog additions in `data/catalog` with tests for supplied-price conversions; these are import records, not a runtime fallback or page-load seed. Why: verify data-only changes without changing the live catalog access model.

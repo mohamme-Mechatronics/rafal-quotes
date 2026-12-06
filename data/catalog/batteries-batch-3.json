@@ -1,0 +1,188 @@
+[
+  {
+    "key": "BAT_FENDI_P12_100",
+    "kind": "item",
+    "category": "batteries",
+    "category_title": "البطاريات",
+    "name": "بطاريات فنداء ليثيوم 100 امبير بلاستيك",
+    "unit": "حبه",
+    "price": 171.052631578947,
+    "pdf_url": "/__l5e/assets-v1/78c30e75-aca6-45a7-8fdd-68a66a868dd4/FENDI_12.8V_100Ah_plastic.pdf",
+    "specs": [
+      "نوع الخلايا: LiFePO4",
+      "الموديل: LARP12100",
+      "فلتية البطارية: 12.8 فلت",
+      "سعة البطارية: 100 أمبير ساعة",
+      "الطاقة: 1280 واط ساعة",
+      "عدد الدورات: 6000 دورة",
+      "المقاس: 331×171×217 مم",
+      "الحماية: IP65",
+      "الهيكل: بلاستيك",
+      "الوظائف الإضافية: Bluetooth"
+    ],
+    "active": true,
+    "sort": 44
+  },
+  {
+    "key": "BAT_FENDI_P12_150",
+    "kind": "item",
+    "category": "batteries",
+    "category_title": "البطاريات",
+    "name": "بطاريات فنداء ليثيوم 150 امبير بلاستيك",
+    "unit": "حبه",
+    "price": 236.842105263158,
+    "pdf_url": "/__l5e/assets-v1/cbe3c9e8-5fdd-444a-89b8-7c77518884a1/FENDI_12.8V_150Ah_plastic.pdf",
+    "specs": [
+      "نوع الخلايا: LiFePO4",
+      "الموديل: LARM12150",
+      "فلتية البطارية: 12.8 فلت",
+      "سعة البطارية: 150 أمبير ساعة",
+      "الطاقة: 1920 واط ساعة",
+      "عدد الدورات: 6000 دورة",
+      "المقاس: 502×187×240 مم",
+      "الحماية: IP65",
+      "الهيكل: بلاستيك",
+      "الوظائف الإضافية: Bluetooth"
+    ],
+    "active": true,
+    "sort": 45
+  },
+  {
+    "key": "BAT_FENDI_P12_200",
+    "kind": "item",
+    "category": "batteries",
+    "category_title": "البطاريات",
+    "name": "بطاريات فنداء ليثيوم 200 امبير بلاستيك",
+    "unit": "حبه",
+    "price": 315.789473684211,
+    "pdf_url": "/__l5e/assets-v1/b226fafb-b30e-4438-82dc-91c8142494e6/FENDI_12.8V_200Ah_plastic.pdf",
+    "specs": [
+      "نوع الخلايا: LiFePO4",
+      "الموديل: LARP12200",
+      "فلتية البطارية: 12.8 فلت",
+      "سعة البطارية: 200 أمبير ساعة",
+      "الطاقة: 2560 واط ساعة",
+      "عدد الدورات: 6000 دورة",
+      "المقاس: 522×242×220 مم",
+      "الحماية: IP65",
+      "الهيكل: بلاستيك",
+      "الوظائف الإضافية: Bluetooth"
+    ],
+    "active": true,
+    "sort": 46
+  },
+  {
+    "key": "BAT_RAFAL_PLUS_16K_48",
+    "kind": "item",
+    "category": "batteries",
+    "category_title": "البطاريات",
+    "name": "بطاريات رافال ليثيوم بلاس 16 كيلو 48 فولت",
+    "unit": "حبه",
+    "price": 1776.315789473684,
+    "pdf_url": "/__l5e/assets-v1/1f6c817a-c957-4bda-bfa1-c06219fe3c8e/RAFAL_51.2V_314Ah_16kWh.pdf",
+    "specs": [
+      "نوع الخلايا: LiFePO4 (EVE A+)",
+      "فلتية البطارية: 51.2 فلت",
+      "سعة البطارية: 314 أمبير ساعة",
+      "الطاقة: 16076 واط ساعة",
+      "الوظائف الإضافية: Bluetooth"
+    ],
+    "active": true,
+    "sort": 47
+  },
+  {
+    "key": "BAT_RAFAL_PLUS_10K_48",
+    "kind": "item",
+    "category": "batteries",
+    "category_title": "البطاريات",
+    "name": "بطاريات رافال ليثيوم بلاس 10 كيلو 48 فولت",
+    "unit": "حبه",
+    "price": 1394.736842105263,
+    "pdf_url": "/__l5e/assets-v1/1fc3c892-a3e0-4d06-969f-f972757a3076/RAFAL_51.2V_200Ah_10kWh.pdf",
+    "specs": [
+      "نوع الخلايا: LiFePO4 (EVE A+)",
+      "فلتية البطارية: 51.2 فلت",
+      "سعة البطارية: 200 أمبير ساعة",
+      "الطاقة: 10240 واط ساعة",
+      "الوظائف الإضافية: Bluetooth"
+    ],
+    "active": true,
+    "sort": 48
+  },
+  {
+    "key": "BAT_RAFAL_PLUS_8K_24",
+    "kind": "item",
+    "category": "batteries",
+    "category_title": "البطاريات",
+    "name": "بطاريات رافال ليثيوم بلاس 8 كيلو 24 فولت",
+    "unit": "حبه",
+    "price": 1013.157894736842,
+    "pdf_url": "/__l5e/assets-v1/48fdca38-1d20-4eb7-8327-f9ba14ac54d2/RAFAL_25.6V_314Ah_8kWh.pdf",
+    "specs": [
+      "نوع الخلايا: LiFePO4 (EVE A+)",
+      "فلتية البطارية: 25.6 فلت",
+      "سعة البطارية: 314 أمبير ساعة",
+      "الطاقة: 8038 واط ساعة",
+      "الوظائف الإضافية: Bluetooth"
+    ],
+    "active": true,
+    "sort": 49
+  },
+  {
+    "key": "BAT_RAFAL_PLUS_5K_48",
+    "kind": "item",
+    "category": "batteries",
+    "category_title": "البطاريات",
+    "name": "بطاريات رافال ليثيوم بلاس 5 كيلو 48 فولت",
+    "unit": "حبه",
+    "price": 736.842105263158,
+    "pdf_url": "/__l5e/assets-v1/0d386370-4556-4a99-840d-9adeae12b00b/RAFAL_51.2V_100Ah_5kWh.pdf",
+    "specs": [
+      "نوع الخلايا: LiFePO4 (EVE A+)",
+      "فلتية البطارية: 51.2 فلت",
+      "سعة البطارية: 100 أمبير ساعة",
+      "الطاقة: 5120 واط ساعة",
+      "الوظائف الإضافية: Bluetooth"
+    ],
+    "active": true,
+    "sort": 50
+  },
+  {
+    "key": "BAT_RAFAL_PLUS_5K_24",
+    "kind": "item",
+    "category": "batteries",
+    "category_title": "البطاريات",
+    "name": "بطاريات رافال ليثيوم بلاس 5 كيلو 24 فولت",
+    "unit": "حبه",
+    "price": 736.842105263158,
+    "pdf_url": "/__l5e/assets-v1/e630310c-7781-41f8-a8b3-15ea7a34c202/RAFAL_25.6V_200Ah_5kWh.pdf",
+    "specs": [
+      "نوع الخلايا: LiFePO4 (EVE A+)",
+      "فلتية البطارية: 25.6 فلت",
+      "سعة البطارية: 200 أمبير ساعة",
+      "الطاقة: 5120 واط ساعة",
+      "الوظائف الإضافية: Bluetooth"
+    ],
+    "active": true,
+    "sort": 51
+  },
+  {
+    "key": "BAT_RAFAL_PLUS_2_5K_24",
+    "kind": "item",
+    "category": "batteries",
+    "category_title": "البطاريات",
+    "name": "بطاريات رافال ليثيوم بلاس 2.5 كيلو 24 فولت",
+    "unit": "حبه",
+    "price": 447.368421052632,
+    "pdf_url": "/__l5e/assets-v1/0fec9c03-0ceb-40cb-a9e4-584aaeff6681/RAFAL_25.6V_100Ah_2.5kWh.pdf",
+    "specs": [
+      "نوع الخلايا: LiFePO4 (EVE A+)",
+      "فلتية البطارية: 25.6 فلت",
+      "سعة البطارية: 100 أمبير ساعة",
+      "الطاقة: 2560 واط ساعة",
+      "الوظائف الإضافية: Bluetooth"
+    ],
+    "active": true,
+    "sort": 52
+  }
+]
