@@ -1,10 +1,8 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 import { applyAutoRules, type CatItem } from "@/lib/auto-rules";
 import { useQuery } from "@tanstack/react-query";
-import { useServerFn } from "@tanstack/react-start";
 import { Search, FilePlus2, Save, Minus, Plus, Trash2, Check, Zap, Battery, Sun, Box, ShieldCheck, Server, Home, Cpu, Cable, Wrench, Printer, History, Share2, X, Download, Droplets } from "lucide-react";
-import { listCatalog, listCustomers, saveQuote, listQuotes, sendAttachment, ensureCustomerByPhone, uploadQuotePdf, getKwhPrice, setKwhPrice } from "@/lib/crm.functions";
-import { offlineQuery } from "@/lib/offline-cache";
+import { listCatalog, listCustomers, saveQuote, listQuotes, sendAttachment, ensureCustomerByPhone, getKwhPrice, setKwhPrice } from "@/lib/local-db";
 import { BOT_PRESETS } from "@/lib/bot-presets";
 import { findQuotePageCut } from "@/lib/quote-page-cuts";
 
@@ -417,11 +415,11 @@ export async function quotePdfBase64(no: string, cust: { name: string; phone: st
 }
 
 export function QuoteBuilder({ pw, initialCustomerId }: { pw: string; initialCustomerId?: string | null }) {
-  const listC = useServerFn(listCatalog), listCu = useServerFn(listCustomers), save = useServerFn(saveQuote), sendA = useServerFn(sendAttachment), listQ = useServerFn(listQuotes), ensureC = useServerFn(ensureCustomerByPhone), upPdf = useServerFn(uploadQuotePdf);
+  const listC = listCatalog, listCu = listCustomers, save = saveQuote, sendA = sendAttachment, listQ = listQuotes, ensureC = ensureCustomerByPhone;
   const [sharePhone, setSharePhone] = useState("");
-  const { data: rows = [] } = useQuery(offlineQuery({ queryKey: ["catalog"], queryFn: () => listC({ data: { pw } }) }));
-  const { data: customers = [], refetch: refetchCu } = useQuery(offlineQuery({ queryKey: ["quote-customers"], queryFn: () => listCu({ data: { pw } }) }));
-  const { data: quotes = [], refetch: refetchQ } = useQuery(offlineQuery({ queryKey: ["quotes"], queryFn: () => listQ({ data: { pw } }) }));
+  const { data: rows = [] } = useQuery(({ queryKey: ["catalog"], queryFn: () => listC({ data: { pw } }) }));
+  const { data: customers = [], refetch: refetchCu } = useQuery(({ queryKey: ["quote-customers"], queryFn: () => listCu({ data: { pw } }) }));
+  const { data: quotes = [], refetch: refetchQ } = useQuery(({ queryKey: ["quotes"], queryFn: () => listQ({ data: { pw } }) }));
 
   const [active, setActive] = useState("inverters");
   const [q, setQ] = useState("");
@@ -440,9 +438,9 @@ export function QuoteBuilder({ pw, initialCustomerId }: { pw: string; initialCus
   const [tiers, setTiers] = useState<Tiers | null>(null);
   const [invs, setInvs] = useState<InvChoice[] | null>(null);
   const [invKw, setInvKw] = useState<InvChoice | null>(null);
-  const getKwh = useServerFn(getKwhPrice);
-  const saveKwh = useServerFn(setKwhPrice);
-  const { data: kwhData, refetch: refetchKwh } = useQuery(offlineQuery({ queryKey: ["kwh_price"], queryFn: () => getKwh({ data: { pw } }) }));
+  const getKwh = getKwhPrice;
+  const saveKwh = setKwhPrice;
+  const { data: kwhData, refetch: refetchKwh } = useQuery(({ queryKey: ["kwh_price"], queryFn: () => getKwh({ data: { pw } }) }));
   const kwhPrice = kwhData?.kwh_price ?? DEFAULT_KWH_PRICE;
   const [kwhEdit, setKwhEdit] = useState<string | null>(null);
   const saveKwhPrice = async () => {
@@ -596,18 +594,10 @@ export function QuoteBuilder({ pw, initialCustomerId }: { pw: string; initialCus
     let ph = (sharePhone || cust.phone).replace(/\D/g, "").replace(/^00/, "");
     if (/^0?7\d{8}$/.test(ph)) ph = "967" + ph.replace(/^0/, "");
     if (ph && !/^\d{9,15}$/.test(ph)) return setMsg("رقم غير صحيح");
-    // Open the tab synchronously so the browser doesn't block it after the upload.
-    const tab = ph ? window.open("about:blank", "_blank") : null;
     setBusy(true); setMsg(null);
     try {
       const num = no ?? "RAFAL-Q-" + Date.now().toString().slice(-6);
       const b64 = await quotePdfBase64(num, cust, chosen, notes);
-      if (ph) {
-        const { url } = await upPdf({ data: { pw, file_name: `عرض سعر ${num}.pdf`, b64 } });
-        const wa = `https://wa.me/${ph}?text=${encodeURIComponent(`عرض سعر ${num} — رافال للطاقة المتجددة\n${url}`)}`;
-        if (tab) tab.location.href = wa; else window.location.href = wa;
-        return;
-      }
       const bin = Uint8Array.from(atob(b64), (ch) => ch.charCodeAt(0));
       const file = new File([bin], `عرض سعر ${num}.pdf`, { type: "application/pdf" });
       if (navigator.canShare?.({ files: [file] })) {

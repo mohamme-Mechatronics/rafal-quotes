@@ -1,9 +1,7 @@
 import { useState } from "react";
 import { useQuery } from "@tanstack/react-query";
-import { useServerFn } from "@tanstack/react-start";
 import { Search, FileText, Save, Pencil, X, Plus, Trash2, ChevronLeft, Zap } from "lucide-react";
-import { listCatalog, saveCatalogItem, createCatalogItem, deleteCatalogItem } from "@/lib/crm.functions";
-import { offlineQuery } from "@/lib/offline-cache";
+import { listCatalog, saveCatalogItem, createCatalogItem, deleteCatalogItem } from "@/lib/local-db";
 import { AutoRulesDialog } from "@/components/AutoRulesDialog";
 import { rulesOf, type CatItem } from "@/lib/auto-rules";
 
@@ -60,9 +58,9 @@ function Folder({ title, count, open, onToggle, level, children }: { title: stri
 }
 
 export function Catalog({ pw }: { pw: string }) {
-  const list = useServerFn(listCatalog);
-  const del = useServerFn(deleteCatalogItem);
-  const { data: rows = [], refetch } = useQuery(offlineQuery({ queryKey: ["catalog"], queryFn: () => list({ data: { pw } }) }));
+  const list = listCatalog;
+  const del = deleteCatalogItem;
+  const { data: rows = [], refetch } = useQuery(({ queryKey: ["catalog"], queryFn: () => list({ data: { pw } }) }));
   const onDelete = async (r: Row) => {
     if (!window.confirm(`حذف "${r.name}" نهائياً؟`)) return;
     try { await del({ data: { pw, key: r.key } }); await refetch(); } catch (e) { alert((e as Error).message); }
@@ -158,7 +156,7 @@ export function Catalog({ pw }: { pw: string }) {
 }
 
 function EditCard({ r, pw, onClose, onSaved }: { r: Row; pw: string; onClose: () => void; onSaved: () => void }) {
-  const save = useServerFn(saveCatalogItem);
+  const save = saveCatalogItem;
   const [name, setName] = useState(r.name);
   const [price, setPrice] = useState(r.price == null ? "" : String(r.price));
   const [unit, setUnit] = useState(r.unit ?? "");
@@ -225,7 +223,7 @@ function EditCard({ r, pw, onClose, onSaved }: { r: Row; pw: string; onClose: ()
 }
 
 function NewItemCard({ rows, pw, onClose, onSaved }: { rows: Row[]; pw: string; onClose: () => void; onSaved: (key: string) => void }) {
-  const create = useServerFn(createCatalogItem);
+  const create = createCatalogItem;
   const cats = [...new Map(rows.filter((r) => r.kind === "item").map((r) => [r.category, r.category_title ?? r.category])).entries()];
   const [name, setName] = useState("");
   const [price, setPrice] = useState("");

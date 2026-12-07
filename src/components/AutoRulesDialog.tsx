@@ -1,7 +1,6 @@
 import { useState } from "react";
-import { useServerFn } from "@tanstack/react-start";
 import { X, Save, Plus, Trash2 } from "lucide-react";
-import { saveAutoRules } from "@/lib/crm.functions";
+import { saveAutoRules } from "@/lib/local-db";
 import { emptyRule, kwOf, rulesOf, type AutoRule, type CatItem } from "@/lib/auto-rules";
 
 const SCOPES: [AutoRule["scope"], string][] = [["all", "كل العروض"], ["res", "كل العروض السكنية"], ["com", "كل العروض التجارية"], ["custom", "عروض بشروط معيّنة"]];
@@ -18,7 +17,7 @@ const caps = (items: CatItem[], cat: string) => [...new Set(items.filter((i) => 
 const toggleIn = <T,>(a: T[], v: T) => (a.includes(v) ? a.filter((x) => x !== v) : [...a, v]);
 
 export function AutoRulesDialog({ item, items, pw, onClose, onSaved }: { item: CatItem; items: CatItem[]; pw: string; onClose: () => void; onSaved: () => void }) {
-  const save = useServerFn(saveAutoRules);
+  const save = saveAutoRules;
   const init = rulesOf(item);
   const [off, setOff] = useState(init.length === 0);
   const [rules, setRules] = useState<AutoRule[]>(init.length ? init : [emptyRule()]);

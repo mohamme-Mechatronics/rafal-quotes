@@ -1,8 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { useEffect, useState } from "react";
-import { useServerFn } from "@tanstack/react-start";
-import { Lock, Moon, Sun, LogOut } from "lucide-react";
-import { listCatalog } from "@/lib/crm.functions";
+import { Moon, Sun } from "lucide-react";
 import { QuoteBuilder } from "@/components/QuoteBuilder";
 import { Catalog } from "@/components/Catalog";
 import { BrandMark } from "@/components/BrandMark";
@@ -21,51 +19,11 @@ export const Route = createFileRoute("/")({
   component: Index,
 });
 
-const PW_KEY = "actes_pw";
-
 function Index() {
-  const [pw, setPw] = useState<string | null>(null);
-  useEffect(() => { setPw(localStorage.getItem(PW_KEY)); }, []);
-  if (!pw) return <Login onOk={(p) => { localStorage.setItem(PW_KEY, p); setPw(p); }} />;
-  return <Dashboard pw={pw} onLogout={() => { localStorage.removeItem(PW_KEY); setPw(null); }} />;
+  return <Dashboard />;
 }
 
-function Login({ onOk }: { onOk: (p: string) => void }) {
-  const check = useServerFn(listCatalog);
-  const [v, setV] = useState("");
-  const [err, setErr] = useState("");
-  const [busy, setBusy] = useState(false);
-  return (
-    <div dir="rtl" className="rafal-backdrop flex min-h-screen items-center justify-center p-6">
-      <form
-        className="w-full max-w-sm space-y-5 rounded-3xl border border-border bg-card p-7 shadow-xl"
-        onSubmit={async (e) => {
-          e.preventDefault(); setBusy(true); setErr("");
-          try { await check({ data: { pw: v } }); onOk(v); }
-          catch { setErr("كلمة المرور غير صحيحة"); }
-          finally { setBusy(false); }
-        }}
-      >
-        <div className="flex flex-col items-center gap-3">
-          <BrandMark className="h-14" />
-          <p className="text-sm font-semibold text-muted-foreground">رافــــــــال للطاقة المتجددة</p>
-          <span className="h-0.5 w-16 rounded-full bg-primary" />
-        </div>
-        <label htmlFor="pw" className="block text-sm text-muted-foreground">كلمة المرور</label>
-        <div className="relative">
-          <Lock className="absolute right-3 top-2.5 h-4 w-4 text-muted-foreground" />
-          <input id="pw" type="password" value={v} onChange={(e) => setV(e.target.value)} className="w-full rounded-xl border border-input bg-background py-2 pl-3 pr-9 outline-hidden focus:ring-2 focus:ring-ring" />
-        </div>
-        {err && <p className="text-sm text-destructive">{err}</p>}
-        <button disabled={busy || !v} className="w-full rounded-xl bg-primary py-2.5 font-semibold text-primary-foreground shadow-md transition hover:opacity-90 disabled:opacity-60">
-          {busy ? "جاري الدخول..." : "دخول"}
-        </button>
-      </form>
-    </div>
-  );
-}
-
-function Dashboard({ pw, onLogout }: { pw: string; onLogout: () => void }) {
+function Dashboard() {
   const [dark, setDark] = useState(false);
   const [tab, setTab] = useState<"quote" | "catalog">("quote");
   useEffect(() => { const d = localStorage.getItem("actes_dark") === "1"; setDark(d); document.documentElement.classList.toggle("dark", d); }, []);
@@ -79,7 +37,6 @@ function Dashboard({ pw, onLogout }: { pw: string; onLogout: () => void }) {
             <button onClick={toggleDark} aria-label={dark ? "الوضع الفاتح" : "الوضع الليلي"} className="rounded-lg p-2 text-muted-foreground hover:bg-muted">
               {dark ? <Sun className="h-5 w-5" /> : <Moon className="h-5 w-5" />}
             </button>
-            <button onClick={onLogout} aria-label="تسجيل الخروج" className="rounded-lg p-2 text-muted-foreground hover:bg-muted"><LogOut className="h-5 w-5" /></button>
           </div>
           <nav className="flex gap-1">
             <button className={tabCls(tab === "quote")} onClick={() => setTab("quote")}>عرض سعر</button>
@@ -90,7 +47,7 @@ function Dashboard({ pw, onLogout }: { pw: string; onLogout: () => void }) {
       </header>
       <main className="mx-auto w-full max-w-7xl flex-1 overflow-x-hidden md:p-5">
         <div className="bg-card md:rounded-2xl md:border md:border-border md:shadow-sm">
-          {tab === "quote" ? <QuoteBuilder pw={pw} /> : <Catalog pw={pw} />}
+          {tab === "quote" ? <QuoteBuilder pw="local" /> : <Catalog pw="local" />}
         </div>
       </main>
       <footer className="py-4 text-center text-xs text-muted-foreground">رافــــــــال للطاقة المتجددة · <span dir="ltr">RAFAL®</span></footer>
