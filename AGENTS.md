@@ -30,7 +30,8 @@ use the editor.
 <!-- LOVABLE:END -->
 
 ## Project rules
-- Access is one shared password (secret DASHBOARD_PASSWORD) checked in every server function in src/lib/crm.functions.ts; tables have RLS on with no policies, so only server code (service role) reaches them. Why: imported app used this model.
-- Quote PDFs uploaded for WhatsApp links go to private bucket `quote-files` with signed URLs. Why: no public files.
-- `sendAttachment` is a stub (bot not imported). Why: bot sending was out of scope.
-- Keep catalog additions in `data/catalog` with tests for supplied-price conversions; these are import records, not a runtime fallback or page-load seed. Why: verify data-only changes without changing the live catalog access model.
+- The app runs fully on-device: all data (catalog, customers, quotes, kWh price) lives in IndexedDB via src/lib/local-db.ts; no server functions or Cloud calls at runtime. Why: owner needs it to work offline on iPhone.
+- First launch seeds the catalog from src/data/seed-catalog.json (exported from the old Cloud tables). Why: no network needed to start.
+- Offline is a vite-plugin-pwa generateSW worker registered only from src/lib/pwa.ts (refuses dev/preview/iframe). Why: preview safety.
+- Quotes are shared as a PDF file through the phone share sheet, never uploaded. Why: no external links.
+- Keep catalog additions in `data/catalog` with tests for supplied-price conversions. Why: verify data-only changes.
