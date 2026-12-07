@@ -7,7 +7,7 @@
     "name": "الواح إس دي إل SDL 585W",
     "unit": "حبه",
     "price": 94,
-    "pdf_url": "/__l5e/assets-v1/fbc4cb3f-a22c-4dc1-abdf-75e31972bdb6/SDL_585W.pdf",
+    "pdf_url": "/datasheets/SDL_585W.pdf",
     "specs": [
       "قدرة اللوح: 585 وات",
       "الموديل: RM-560-600W-182M/144TB",
@@ -33,7 +33,7 @@
     "name": "الواح إس دي إل SDL 615W",
     "unit": "حبه",
     "price": 98,
-    "pdf_url": "/__l5e/assets-v1/dd43bb24-4932-4dd7-a023-e339e46b0eac/SDL_615W.pdf",
+    "pdf_url": "/datasheets/SDL_615W.pdf",
     "specs": [
       "قدرة اللوح: 615 وات",
       "الموديل: RM-600-630W-182R/132TB",
@@ -59,7 +59,7 @@
     "name": "الواح إس دي إل SDL 730W",
     "unit": "حبه",
     "price": 117,
-    "pdf_url": "/__l5e/assets-v1/133b4334-da1f-4436-81f5-06d148899072/SDL_730W.pdf",
+    "pdf_url": "/datasheets/SDL_730W.pdf",
     "specs": [
       "قدرة اللوح: 730 وات",
       "الموديل: RM-685-730W-210M/132TB",
@@ -85,7 +85,7 @@
     "name": "الواح جي سي إل GCL 715W",
     "unit": "حبه",
     "price": 120,
-    "pdf_url": "/__l5e/assets-v1/e0e9d023-aecd-490a-88e7-59d29969e11b/GCL_715W.pdf",
+    "pdf_url": "/datasheets/GCL_715W.pdf",
     "specs": [
       "قدرة اللوح: 715 وات",
       "الموديل: GCL-NT12/66GDF 715",
@@ -112,7 +112,7 @@
     "name": "الواح جي سي إل GCL 710W",
     "unit": "حبه",
     "price": 118,
-    "pdf_url": "/__l5e/assets-v1/20a5deef-0b49-4599-8b52-44d019dc0da2/GCL_710W.pdf",
+    "pdf_url": "/datasheets/GCL_710W.pdf",
     "specs": [
       "قدرة اللوح: 710 وات",
       "الموديل: GCL-NT12/66GDF 710",
@@ -139,7 +139,7 @@
     "name": "الواح ترينا سولار Trina Solar 720W",
     "unit": "حبه",
     "price": 125,
-    "pdf_url": "/__l5e/assets-v1/773368b3-c10e-4100-9b89-f0c82f54969b/Trina_Solar_720W.pdf",
+    "pdf_url": "/datasheets/Trina_Solar_720W.pdf",
     "specs": [
       "قدرة اللوح: 720 وات",
       "الموديل: TSM-NEG21C.20",
@@ -166,7 +166,7 @@
     "name": "الواح جينكو سولار Jinko Solar 725W",
     "unit": "حبه",
     "price": 123,
-    "pdf_url": "/__l5e/assets-v1/e1d1391f-5429-4a3a-b92c-c5ca92e20331/Jinko_Solar_725W_730W.pdf",
+    "pdf_url": "/datasheets/Jinko_Solar_725W_730W.pdf",
     "specs": [
       "قدرة اللوح: 725 وات",
       "الموديل: Tiger Neo 66HL5-BDV",
@@ -193,7 +193,7 @@
     "name": "الواح جينكو سولار Jinko Solar 730W",
     "unit": "حبه",
     "price": 123,
-    "pdf_url": "/__l5e/assets-v1/e1d1391f-5429-4a3a-b92c-c5ca92e20331/Jinko_Solar_725W_730W.pdf",
+    "pdf_url": "/datasheets/Jinko_Solar_725W_730W.pdf",
     "specs": [
       "قدرة اللوح: 730 وات",
       "الموديل: Tiger Neo 66HL5-BDV",

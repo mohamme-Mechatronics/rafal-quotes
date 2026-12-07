@@ -7,7 +7,7 @@
     "name": "بطاريات فنداء ليثيوم 100 امبير حديد",
     "unit": "حبه",
     "price": 178.947368421053,
-    "pdf_url": "/__l5e/assets-v1/46b33070-3e95-4f86-9ad2-8dc60c369d2e/fendi-100.pdf",
+    "pdf_url": "/datasheets/fendi-100.pdf",
     "specs": [
       "نوع الخلايا: LiFePO4",
       "الموديل: LARM12100",
@@ -33,7 +33,7 @@
     "name": "بطاريات فنداء ليثيوم 150 امبير حديد",
     "unit": "حبه",
     "price": 257.894736842105,
-    "pdf_url": "/__l5e/assets-v1/ef49d640-9c52-4145-92f3-ca1a2f5b6da7/fendi-150.pdf",
+    "pdf_url": "/datasheets/fendi-150.pdf",
     "specs": [
       "نوع الخلايا: LiFePO4",
       "الموديل: LARM12150",
@@ -59,7 +59,7 @@
     "name": "بطاريات فنداء ليثيوم 200 امبير حديد",
     "unit": "حبه",
     "price": 328.947368421053,
-    "pdf_url": "/__l5e/assets-v1/920d05b8-03ff-43cd-89cc-9825fcedf1b9/fendi-200.pdf",
+    "pdf_url": "/datasheets/fendi-200.pdf",
     "specs": [
       "نوع الخلايا: LiFePO4",
       "الموديل: LARM12200",
@@ -85,7 +85,7 @@
     "name": "بطاريات فنداء ليثيوم 314 امبير حديد",
     "unit": "حبه",
     "price": 381.578947368421,
-    "pdf_url": "/__l5e/assets-v1/59be9639-6aa5-4253-bf39-1fd82c54d851/fendi-314.pdf",
+    "pdf_url": "/datasheets/fendi-314.pdf",
     "specs": [
       "نوع الخلايا: LiFePO4",
       "الموديل: LARM12314",

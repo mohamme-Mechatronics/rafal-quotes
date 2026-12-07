@@ -7,7 +7,7 @@
     "name": "محولات رافال 1200 وات Axpert VM II 1200-12",
     "unit": "حبه",
     "price": 160.5263157894737,
-    "pdf_url": "/__l5e/assets-v1/0e9fa366-1640-437b-ad65-d5bf3ffb5fe1/Axpert_VM_II_DS.pdf",
+    "pdf_url": "/datasheets/Axpert_VM_II_DS.pdf",
     "specs": [
       "الموديل: Axpert VM II 1200-12",
       "قدرة الخرج: 1200 وات",
@@ -29,7 +29,7 @@
     "name": "محولات رافال 2500 وات Axpert VM II 2500-24",
     "unit": "حبه",
     "price": 181.57894736842107,
-    "pdf_url": "/__l5e/assets-v1/0e9fa366-1640-437b-ad65-d5bf3ffb5fe1/Axpert_VM_II_DS.pdf",
+    "pdf_url": "/datasheets/Axpert_VM_II_DS.pdf",
     "specs": [
       "الموديل: Axpert VM II 2500-24",
       "قدرة الخرج: 2500 وات",
@@ -51,7 +51,7 @@
     "name": "محولات رافال 3000 وات الجيل الثاني Axpert VM II 3000-24",
     "unit": "حبه",
     "price": 184.21052631578948,
-    "pdf_url": "/__l5e/assets-v1/0e9fa366-1640-437b-ad65-d5bf3ffb5fe1/Axpert_VM_II_DS.pdf",
+    "pdf_url": "/datasheets/Axpert_VM_II_DS.pdf",
     "specs": [
       "الموديل: Axpert VM II 3000-24",
       "قدرة الخرج: 3000 وات",
@@ -73,7 +73,7 @@
     "name": "محولات رافال 3000 وات الجيل الثاني بلاس Axpert VM II Plus 3K",
     "unit": "حبه",
     "price": 163.1578947368421,
-    "pdf_url": "/__l5e/assets-v1/f2e4d088-7dbc-480d-a7ea-5f83ee993f3a/Axpert_VM_II_Plus_3K.pdf",
+    "pdf_url": "/datasheets/Axpert_VM_II_Plus_3K.pdf",
     "specs": [
       "الموديل: Axpert VM II Plus 3K",
       "قدرة الخرج: 3000 وات",
@@ -95,7 +95,7 @@
     "name": "محولات رافال 4000 وات الجيل الثالث توين Axpert VM III TWIN 4K",
     "unit": "حبه",
     "price": 271.0526315789474,
-    "pdf_url": "/__l5e/assets-v1/a723bc9a-4d18-438b-9977-e91130898154/Axpert_VM_III-TWIN_DS_2.pdf",
+    "pdf_url": "/datasheets/Axpert_VM_III-TWIN_DS_2.pdf",
     "specs": [
       "الموديل: Axpert VM III TWIN 4K",
       "قدرة الخرج: 4000 وات",
@@ -120,7 +120,7 @@
     "name": "محولات رافال 6000 وات الجيل الثالث توين Axpert VM III TWIN 6K",
     "unit": "حبه",
     "price": 300.0,
-    "pdf_url": "/__l5e/assets-v1/a723bc9a-4d18-438b-9977-e91130898154/Axpert_VM_III-TWIN_DS_2.pdf",
+    "pdf_url": "/datasheets/Axpert_VM_III-TWIN_DS_2.pdf",
     "specs": [
       "الموديل: Axpert VM III TWIN 6K",
       "قدرة الخرج: 6000 وات",
@@ -145,7 +145,7 @@
     "name": "محولات رافال 8000 الجيل الخامس الترا Axpert Ultra 8K",
     "unit": "حبه",
     "price": 650.0,
-    "pdf_url": "/__l5e/assets-v1/700961d8-d09c-4679-837c-1017e99d720c/Axpert_Ultra_2.pdf",
+    "pdf_url": "/datasheets/Axpert_Ultra_2.pdf",
     "specs": [
       "الموديل: Axpert Ultra 8K",
       "قدرة الخرج: 8000 وات",
@@ -170,7 +170,7 @@
     "name": "محولات رافال 11000 الجيل الخامس الترا Axpert Ultra 11K",
     "unit": "حبه",
     "price": 730.0,
-    "pdf_url": "/__l5e/assets-v1/700961d8-d09c-4679-837c-1017e99d720c/Axpert_Ultra_2.pdf",
+    "pdf_url": "/datasheets/Axpert_Ultra_2.pdf",
     "specs": [
       "الموديل: Axpert Ultra 11K",
       "قدرة الخرج: 11000 وات",
@@ -195,7 +195,7 @@
     "name": "محولات رافال 4000 الجيل الرابع Axpert VM 4 TWIN 4K",
     "unit": "حبه",
     "price": 295.0,
-    "pdf_url": "/__l5e/assets-v1/ac89bb45-01de-4991-8eb1-782979ae3297/Axpert_VM_4-TWIN_2.pdf",
+    "pdf_url": "/datasheets/Axpert_VM_4-TWIN_2.pdf",
     "specs": [
       "الموديل: Axpert VM 4 TWIN 4K",
       "قدرة الخرج: 4000 وات",
@@ -217,7 +217,7 @@
     "name": "محولات رافال 6000 الجيل الرابع Axpert VM 4 TWIN 6K",
     "unit": "حبه",
     "price": 330.2631578947369,
-    "pdf_url": "/__l5e/assets-v1/ac89bb45-01de-4991-8eb1-782979ae3297/Axpert_VM_4-TWIN_2.pdf",
+    "pdf_url": "/datasheets/Axpert_VM_4-TWIN_2.pdf",
     "specs": [
       "الموديل: Axpert VM 4 TWIN 6K",
       "قدرة الخرج: 6000 وات",
@@ -239,7 +239,7 @@
     "name": "محولات رافال 1500 بريمو Axpert VM II Premium+ 1.5K",
     "unit": "حبه",
     "price": 175.0,
-    "pdf_url": "/__l5e/assets-v1/45a603f6-8d8d-4f0a-8663-c547d33c8928/Axpert_VM_II_Premium_Plus-1.5K-6.2K.pdf",
+    "pdf_url": "/datasheets/Axpert_VM_II_Premium_Plus-1.5K-6.2K.pdf",
     "specs": [
       "الموديل: Axpert VM II Premium+ 1.5K",
       "قدرة الخرج: 1500 وات",
@@ -262,7 +262,7 @@
     "name": "محولات رافال 3000 بريمو Axpert VM II Premium+ 3K",
     "unit": "حبه",
     "price": 200.0,
-    "pdf_url": "/__l5e/assets-v1/45a603f6-8d8d-4f0a-8663-c547d33c8928/Axpert_VM_II_Premium_Plus-1.5K-6.2K.pdf",
+    "pdf_url": "/datasheets/Axpert_VM_II_Premium_Plus-1.5K-6.2K.pdf",
     "specs": [
       "الموديل: Axpert VM II Premium+ 3K",
       "قدرة الخرج: 3000 وات",
@@ -285,7 +285,7 @@
     "name": "محولات رافال 4200 بريمو Axpert VM II Premium+ 4.2K",
     "unit": "حبه",
     "price": 250.0,
-    "pdf_url": "/__l5e/assets-v1/45a603f6-8d8d-4f0a-8663-c547d33c8928/Axpert_VM_II_Premium_Plus-1.5K-6.2K.pdf",
+    "pdf_url": "/datasheets/Axpert_VM_II_Premium_Plus-1.5K-6.2K.pdf",
     "specs": [
       "الموديل: Axpert VM II Premium+ 4.2K",
       "قدرة الخرج: 4200 وات",
@@ -308,7 +308,7 @@
     "name": "محولات رافال 6200 بريمو Axpert VM II Premium+ 6.2K",
     "unit": "حبه",
     "price": 294.7368421052632,
-    "pdf_url": "/__l5e/assets-v1/45a603f6-8d8d-4f0a-8663-c547d33c8928/Axpert_VM_II_Premium_Plus-1.5K-6.2K.pdf",
+    "pdf_url": "/datasheets/Axpert_VM_II_Premium_Plus-1.5K-6.2K.pdf",
     "specs": [
       "الموديل: Axpert VM II Premium+ 6.2K",
       "قدرة الخرج: 6200 وات",
@@ -331,7 +331,7 @@
     "name": "محولات رافال 6000 كنج توين الجيل الثاني Axpert KING II-6000-48",
     "unit": "حبه",
     "price": 302.63157894736844,
-    "pdf_url": "/__l5e/assets-v1/f29a168e-27bc-430a-9352-5e228244e231/Axpert_King_II_DS.pdf",
+    "pdf_url": "/datasheets/Axpert_King_II_DS.pdf",
     "specs": [
       "الموديل: Axpert KING II-6000-48",
       "قدرة الخرج: 6000 وات",
@@ -353,7 +353,7 @@
     "name": "محولات رافال 4000 وات برو  IP52 Axpert VM III TWIN IP52 4KW",
     "unit": "حبه",
     "price": 289.47368421052636,
-    "pdf_url": "/__l5e/assets-v1/9fd27466-2997-4a54-8932-21fe7d3524ed/Axpert_VM_III_TWIN_IP52_4K-6K_27A.pdf",
+    "pdf_url": "/datasheets/Axpert_VM_III_TWIN_IP52_4K-6K_27A.pdf",
     "specs": [
       "الموديل: Axpert VM III TWIN IP52 4KW",
       "قدرة الخرج: 4000 وات",
@@ -377,7 +377,7 @@
     "name": "محولات رافال 6000 وات برو  IP52 Axpert VM III TWIN IP52 6KW",
     "unit": "حبه",
     "price": 335.0,
-    "pdf_url": "/__l5e/assets-v1/9fd27466-2997-4a54-8932-21fe7d3524ed/Axpert_VM_III_TWIN_IP52_4K-6K_27A.pdf",
+    "pdf_url": "/datasheets/Axpert_VM_III_TWIN_IP52_4K-6K_27A.pdf",
     "specs": [
       "الموديل: Axpert VM III TWIN IP52 6KW",
       "قدرة الخرج: 6000 وات",
@@ -401,7 +401,7 @@
     "name": "محولات رافال 6500 وات برو  IP52 Axpert VM III TWIN IP52 6.5K",
     "unit": "حبه",
     "price": 340.0,
-    "pdf_url": "/__l5e/assets-v1/311acc92-2b73-4ad8-ad94-525bf244b6d5/Axpert_VM_III_TWIN_IP52_4.5K-6.5K_40A.pdf",
+    "pdf_url": "/datasheets/Axpert_VM_III_TWIN_IP52_4.5K-6.5K_40A.pdf",
     "specs": [
       "الموديل: Axpert VM III TWIN IP52 6.5K",
       "قدرة الخرج: 6500 وات",
@@ -425,7 +425,7 @@
     "name": "محولات رافال 12000 وات برو  IP52 Axpert MAX AIR 12K",
     "unit": "حبه",
     "price": 780.0,
-    "pdf_url": "/__l5e/assets-v1/6529c3da-10a9-4aa2-b9ff-0697150b9c7f/Axpert_MAX_AIR_8kw-10kw-12kw.pdf",
+    "pdf_url": "/datasheets/Axpert_MAX_AIR_8kw-10kw-12kw.pdf",
     "specs": [
       "الموديل: Axpert MAX AIR 12K",
       "قدرة الخرج: 12000 وات",
@@ -448,7 +448,7 @@
     "name": "محولات رافال 6600 وات انفيني سولار اليت IP66 V4 WP Infini V4 WP Elite HMI 6.6KW",
     "unit": "حبه",
     "price": 618.421052631579,
-    "pdf_url": "/__l5e/assets-v1/7a32108d-dfe8-4b7e-9ac0-acb381b2d9aa/Infini_V4_WP_Elite_HMI-6.6kw-8.6kw-10.6kw-12kw-1.pdf",
+    "pdf_url": "/datasheets/Infini_V4_WP_Elite_HMI-6.6kw-8.6kw-10.6kw-12kw-1.pdf",
     "specs": [
       "الموديل: Infini V4 WP Elite HMI 6.6KW",
       "قدرة الخرج: 6600 وات",
@@ -473,7 +473,7 @@
     "name": "محولات رافال 10600 وات انفيني سولار اليت IP66 V4 WP Infini V4 WP Elite HMI 10.6KW",
     "unit": "حبه",
     "price": 830.0,
-    "pdf_url": "/__l5e/assets-v1/7a32108d-dfe8-4b7e-9ac0-acb381b2d9aa/Infini_V4_WP_Elite_HMI-6.6kw-8.6kw-10.6kw-12kw-1.pdf",
+    "pdf_url": "/datasheets/Infini_V4_WP_Elite_HMI-6.6kw-8.6kw-10.6kw-12kw-1.pdf",
     "specs": [
       "الموديل: Infini V4 WP Elite HMI 10.6KW",
       "قدرة الخرج: 10600 وات",

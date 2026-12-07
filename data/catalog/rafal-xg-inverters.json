@@ -7,7 +7,7 @@
     "name": "إنفرتر رافال متصل بالشبكة 6 كيلوواط سنجل فاز XG6KTL",
     "unit": "حبه",
     "price": 400,
-    "pdf_url": "/__l5e/assets-v1/9407a8a0-7672-4849-b72c-0ed56ab120f1/Rafal_XG3-10kW_Single_Phase_On-Grid_Solar_Inverter_datasheet.pdf",
+    "pdf_url": "/datasheets/Rafal_XG3-10kW_Single_Phase_On-Grid_Solar_Inverter_datasheet.pdf",
     "specs": [
       "الموديل: XG6KTL",
       "النوع: متصل بالشبكة On-Grid — سنجل فاز",
@@ -38,7 +38,7 @@
     "name": "إنفرتر رافال متصل بالشبكة 8 كيلوواط سنجل فاز XG8KTL",
     "unit": "حبه",
     "price": 550,
-    "pdf_url": "/__l5e/assets-v1/9407a8a0-7672-4849-b72c-0ed56ab120f1/Rafal_XG3-10kW_Single_Phase_On-Grid_Solar_Inverter_datasheet.pdf",
+    "pdf_url": "/datasheets/Rafal_XG3-10kW_Single_Phase_On-Grid_Solar_Inverter_datasheet.pdf",
     "specs": [
       "الموديل: XG8KTL",
       "النوع: متصل بالشبكة On-Grid — سنجل فاز",
@@ -69,7 +69,7 @@
     "name": "إنفرتر رافال متصل بالشبكة 10 كيلوواط سنجل فاز XG10KTL",
     "unit": "حبه",
     "price": 650,
-    "pdf_url": "/__l5e/assets-v1/9407a8a0-7672-4849-b72c-0ed56ab120f1/Rafal_XG3-10kW_Single_Phase_On-Grid_Solar_Inverter_datasheet.pdf",
+    "pdf_url": "/datasheets/Rafal_XG3-10kW_Single_Phase_On-Grid_Solar_Inverter_datasheet.pdf",
     "specs": [
       "الموديل: XG10KTL",
       "النوع: متصل بالشبكة On-Grid — سنجل فاز",
@@ -100,7 +100,7 @@
     "name": "إنفرتر رافال متصل بالشبكة 25 كيلوواط ثلاثي فاز XG25KTR",
     "unit": "حبه",
     "price": 1100,
-    "pdf_url": "/__l5e/assets-v1/1d1ba88e-2542-48f7-a7b2-7c1a15bf8f48/Rafal_XG17-25kW_Three_Phase_On-Grid_Solar_Inverter_datasheet_1.pdf",
+    "pdf_url": "/datasheets/Rafal_XG17-25kW_Three_Phase_On-Grid_Solar_Inverter_datasheet_1.pdf",
     "specs": [
       "الموديل: XG25KTR",
       "النوع: متصل بالشبكة On-Grid — ثلاثي فاز",
@@ -131,7 +131,7 @@
     "name": "إنفرتر رافال متصل بالشبكة 30 كيلوواط ثلاثي فاز XG30KTR",
     "unit": "حبه",
     "price": 1500,
-    "pdf_url": "/__l5e/assets-v1/098326b7-8e31-4d0c-9314-64a724a1b591/Rafal_XG30-40kW_Three_Phase_On-Grid_Solar_Inverter_datasheet_1.pdf",
+    "pdf_url": "/datasheets/Rafal_XG30-40kW_Three_Phase_On-Grid_Solar_Inverter_datasheet_1.pdf",
     "specs": [
       "الموديل: XG30KTR",
       "النوع: متصل بالشبكة On-Grid — ثلاثي فاز",
@@ -162,7 +162,7 @@
     "name": "إنفرتر رافال متصل بالشبكة 110 كيلوواط ثلاثي فاز XG110KTR-F",
     "unit": "حبه",
     "price": 3500,
-    "pdf_url": "/__l5e/assets-v1/0b1ab1d0-ac2f-4efd-8b26-e31a771a1bb2/Rafal_XG100-136kW_Three_Phase_On-Grid_Solar_Inverter_datasheet.pdf",
+    "pdf_url": "/datasheets/Rafal_XG100-136kW_Three_Phase_On-Grid_Solar_Inverter_datasheet.pdf",
     "specs": [
       "الموديل: XG110KTR-F",
       "النوع: متصل بالشبكة On-Grid — ثلاثي فاز",
