@@ -649,11 +649,11 @@ export function QuoteBuilder({ pw, initialCustomerId }: { pw: string; initialCus
   };
 
   return (
-    <div className="grid gap-3 p-3 lg:h-full lg:grid-cols-[minmax(0,1fr)_360px] lg:overflow-hidden">
-      <section className="flex min-h-0 flex-col gap-3">
+    <div className="grid grid-cols-[minmax(0,1fr)] gap-3 p-3 lg:h-full lg:grid-cols-[minmax(0,1fr)_360px] lg:overflow-hidden">
+      <section className="flex min-h-0 min-w-0 flex-col gap-3">
         <div className="flex flex-wrap items-center gap-2">
           <h2 className="flex items-center gap-2 text-lg font-bold"><FilePlus2 className="h-5 w-5 text-primary" />إنشاء عرض سعر</h2>
-          <div className="mr-auto flex items-center gap-1 text-xs">
+          <div className="flex w-full flex-wrap items-center gap-1 text-xs sm:mr-auto sm:w-auto">
             <span className="text-muted-foreground">العملة:</span>
             {(Object.keys(CURS) as Cur[]).map((c) => (
               <button key={c} type="button" onClick={() => setCur(c)} className={`rounded-lg px-3 py-1.5 font-bold ${cur === c ? "bg-primary text-primary-foreground" : "bg-muted hover:bg-muted/70"}`}>{CURS[c].label}</button>
@@ -706,9 +706,9 @@ export function QuoteBuilder({ pw, initialCustomerId }: { pw: string; initialCus
         <div className="grid grid-cols-2 gap-1.5 sm:grid-cols-5">
           {TABLES.map((t) => { const n = countIn(t.k), all = t.k === "custom" ? 0 : byCat[t.k]?.length ?? 0; return (
             <button key={t.k} onClick={() => { setActive(t.k); setQ(""); }} style={{ minWidth: 0 }}
-              className={`group relative flex items-center gap-1.5 rounded-lg border px-2 py-1 text-right transition-all duration-200 hover:shadow-md ${active === t.k ? "border-accent bg-accent text-accent-foreground shadow" : "bg-card"}`}>
+              className={`group relative flex items-center gap-1.5 min-h-9 rounded-lg border px-2 py-1 text-right transition-all duration-200 hover:shadow-md ${active === t.k ? "border-accent bg-accent text-accent-foreground shadow" : "bg-card"}`}>
               <t.i className={`h-3.5 w-3.5 shrink-0 ${active === t.k ? "" : "text-primary"}`} />
-              <span className="truncate text-[11px] font-bold leading-tight">{t.t}</span>
+              <span className="line-clamp-2 min-w-0 text-[11px] font-bold leading-tight">{t.t}</span>
               <span className="mr-auto shrink-0 text-[9px] opacity-70">{t.k === "custom" ? "حر" : all}</span>
               {n > 0 && <span className="absolute -top-1.5 left-0.5 flex h-4 min-w-4 items-center justify-center rounded-full bg-destructive px-1 text-[9px] font-bold text-destructive-foreground animate-in zoom-in">{n}</span>}
             </button>); })}
@@ -717,7 +717,7 @@ export function QuoteBuilder({ pw, initialCustomerId }: { pw: string; initialCus
         <div key={active} className="flex min-h-0 flex-1 flex-col overflow-hidden rounded-xl border bg-card animate-in fade-in slide-in-from-bottom-2 duration-300">
           <div className="flex items-center gap-2 border-b bg-muted/40 p-2.5">
             <span className="font-bold">{TABLES.find((t) => t.k === active)?.t}</span>
-            {active !== "custom" && <label className="mr-auto flex items-center gap-1 rounded-lg border bg-background px-2"><Search className="h-4 w-4 text-muted-foreground" /><input value={q} onChange={(e) => setQ(e.target.value)} placeholder="بحث..." className="w-36 bg-transparent py-1 text-sm outline-none" /></label>}
+            {active !== "custom" && <label className="mr-auto flex min-w-0 max-w-[60%] items-center gap-1 rounded-lg border bg-background px-2"><Search className="h-4 w-4 text-muted-foreground" /><input value={q} onChange={(e) => setQ(e.target.value)} placeholder="بحث..." className="w-full min-w-0 sm:w-36 bg-transparent py-1 text-sm outline-none" /></label>}
           </div>
           {active === "custom" ? (
             <div className="grid gap-2 p-3 sm:grid-cols-[1fr_110px_90px_auto]">
